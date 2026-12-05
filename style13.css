@@ -4,6 +4,7 @@
     --white: hsl(0, 0%, 100%);
     --very-Dark-Magenta: hsl(300, 43%, 22%);
     --soft-Pink: hsl(333, 80%, 67%);
+    --color: hsl(228, 45%, 44%);
 }
 
 * {
@@ -16,8 +17,8 @@ body {
     margin: 0;
     min-height: 100vh;
     background:
-        url("./images/bg-pattern-top-desktop.svg") top left / 36.5rem 22.625rem no-repeat,
-        url("./images/bg-pattern-bottom-desktop.svg") bottom right / 67.8125rem 42.0625rem no-repeat;
+        url("bg-pattern-top-desktop.svg") top left / 36.5rem 22.625rem no-repeat,
+        url("bg-pattern-bottom-desktop.svg") bottom right / 67.8125rem 42.0625rem no-repeat;
 }
 
 main {
@@ -229,5 +230,5 @@ main {
 }
 
 .attribution a {
-    color: hsl(228, 45%, 44%);
+    color:var(--color);
 }
