@@ -1,0 +1,233 @@
+:root {
+    --dark-Grayish-Magenta: hsl(303, 10%, 53%);
+    --light-Grayish-Magenta: hsl(300, 24%, 96%);
+    --white: hsl(0, 0%, 100%);
+    --very-Dark-Magenta: hsl(300, 43%, 22%);
+    --soft-Pink: hsl(333, 80%, 67%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "League Spartan", sans-serif;
+    font-size: 0.9375rem;
+    margin: 0;
+    min-height: 100vh;
+    background:
+        url("./images/bg-pattern-top-desktop.svg") top left / 36.5rem 22.625rem no-repeat,
+        url("./images/bg-pattern-bottom-desktop.svg") bottom right / 67.8125rem 42.0625rem no-repeat;
+}
+
+main {
+    max-width: 69.375rem;
+    margin: 0 auto;
+    padding: 7.25rem 0 6.25rem;
+}
+
+.social-proof {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 15.25rem;
+}
+
+.social-proof-text {
+    max-width: 28rem;
+}
+
+.social-proof-text h1 {
+    color: var(--very-Dark-Magenta);
+    font-size: 3.5rem;
+    line-height: 0.86;
+    font-weight: 700;
+    letter-spacing: -0.125rem;
+    margin: 0 0 1.75rem;
+}
+
+.social-proof-text>p {
+    color: var(--dark-Grayish-Magenta);
+    font-size: 1.125rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    background-color: var(--light-Grayish-Magenta);
+    color: var(--very-Dark-Magenta);
+    width: 27.8125rem;
+    padding: 1.125rem 2rem;
+    gap: 2rem;
+    border-radius: 0.5rem;
+}
+
+.rating p {
+    margin: 0;
+    font-weight: 700;
+}
+
+.stars {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.stars img {
+    display: block;
+    width: 1.0625rem;
+    height: 1.0625rem;
+}
+
+.social-proof-ratings {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.social-proof-ratings .rating:nth-child(2) {
+    margin-left: 3rem;
+}
+
+.social-proof-ratings .rating:nth-child(3) {
+    margin-left: 6rem;
+}
+
+.social-proof-review {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.875rem;
+    margin-top: 3.75rem;
+}
+
+.review {
+    background-color: var(--very-Dark-Magenta);
+    width: 21.875rem;
+    height: 14rem;
+    padding: 2.25rem 2rem 2rem;
+    border-radius: 0.5rem;
+    color: var(--white);
+}
+
+.review:nth-child(2) {
+    margin-top: 1rem;
+}
+
+.review:nth-child(3) {
+    margin-top: 2rem;
+}
+
+.review-header {
+    display: flex;
+    align-items: center;
+    gap: 1.375rem;
+}
+
+.review-header img {
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+.review-person h2,
+.review-person p {
+    margin: 0;
+}
+
+.review-person h2 {
+    font-size: 1rem;
+    line-height: 1.25;
+}
+
+.review-person p {
+    color: var(--soft-Pink);
+    line-height: 1.25;
+}
+
+.review blockquote {
+    margin: 1.75rem 0 0;
+    padding-inline: 0.75rem;
+    line-height: 1.38;
+}
+
+@media (max-width: 43.75rem) {
+    body {
+        background:
+            url("./images/bg-pattern-top-mobile.svg") top left / 23.375rem 14.5rem no-repeat,
+            url("./images/bg-pattern-bottom-mobile.svg") bottom right / 23.4375rem 31.4375rem no-repeat;
+    }
+
+    main {
+        width: calc(100% - 3rem);
+        padding: 5.125rem 0 4.875rem;
+    }
+
+    .social-proof {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .social-proof-text {
+        max-width: 100%;
+    }
+
+    .social-proof-ratings {
+        width: 100%;
+        margin-top: 2.5rem;
+    }
+
+    .social-proof-ratings .rating {
+        width: 100%;
+        margin-left: 0;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.75rem;
+        padding: 1rem;
+    }
+
+    .social-proof-ratings .rating:nth-child(2),
+    .social-proof-ratings .rating:nth-child(3) {
+        margin-left: 0;
+    }
+
+    .social-proof-text h1 {
+        font-size: 2.375rem;
+        line-height: 0.9;
+        letter-spacing: -0.08rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .social-proof-text>p {
+        font-size: 1.125rem;
+        line-height: 1.35;
+    }
+
+    .social-proof-review {
+        flex-direction: column;
+        gap: 1rem;
+        margin-top: 3.25rem;
+    }
+
+    .review,
+    .review:nth-child(2),
+    .review:nth-child(3) {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        margin-top: 0;
+        text-align: left;
+    }
+}
+
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
