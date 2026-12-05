@@ -157,8 +157,8 @@ main {
 @media (max-width: 43.75rem) {
     body {
         background:
-            url("./images/bg-pattern-top-mobile.svg") top left / 23.375rem 14.5rem no-repeat,
-            url("./images/bg-pattern-bottom-mobile.svg") bottom right / 23.4375rem 31.4375rem no-repeat;
+            url("bg-pattern-top-mobile.svg") top left / 23.375rem 14.5rem no-repeat,
+            url("bg-pattern-bottom-mobile.svg") bottom right / 23.4375rem 31.4375rem no-repeat;
     }
 
     main {
